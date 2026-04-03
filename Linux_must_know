@@ -1,0 +1,163 @@
+Must know linux commands  
+
+
+# 🔥 LINUX DEVOPS MUST-KNOW COMMANDS (ONE PAGE + EXPLANATION)
+
+## 📁 Navigation
+
+pwd              # show current directory
+ls               # list files
+ls -la           # list all files (including hidden)
+cd <dir>         # move into directory
+cd ..            # go one level back
+cd ~             # go to home directory
+
+---
+
+## 📂 File & Directory Management
+
+touch file.txt        # create empty file
+mkdir folder          # create directory
+rm file.txt           # delete file
+rm -r folder          # delete folder
+rm -rf folder         # force delete (dangerous)
+cp file1 file2        # copy file
+mv file1 file2        # move or rename file
+
+---
+
+## 📖 Viewing Files
+
+cat file.txt          # display entire file
+less file.txt         # view file with scroll
+head file.txt         # first 10 lines
+tail file.txt         # last 10 lines
+tail -f file.txt      # 🔥 live log monitoring
+
+---
+
+## ✏️ Editing Files
+
+nano file.txt         # simple editor
+vim file.txt          # advanced editor
+
+---
+
+## 🔐 Permissions
+
+chmod +x script.sh    # make file executable
+chmod 755 file        # set read/write/execute permissions
+chown user:user file  # change file owner
+
+---
+
+## 👤 Users
+
+who                         # show logged-in users
+id                          # show user ID and groups
+sudo useradd name           # create user
+sudo passwd name            # set password
+sudo usermod -aG group user # add user to group
+sudo deluser name           # delete user
+
+---
+
+## ⚙️ Processes
+
+ps aux              # list running processes
+top                 # live process monitor
+kill <pid>          # kill process by ID
+pkill <name>        # kill process by name
+
+---
+
+## 💾 Disk & Storage
+
+df -h                          # show disk usage
+du -sh *                       # folder sizes
+du -ah | sort -rh | head       # find largest files
+
+---
+
+## 🌐 Networking
+
+ip a                   # show IP address
+ping google.com        # test connectivity
+curl http://example.com # send request to server
+wget <url>             # download file
+ss -tulnp              # show open ports
+
+---
+
+## 📦 Packages (Ubuntu)
+
+sudo apt update        # refresh package list
+sudo apt upgrade       # upgrade installed packages
+sudo apt install pkg   # install package
+sudo apt remove pkg    # remove package
+
+---
+
+## 🔄 Services
+
+sudo systemctl start <service>    # start service
+sudo systemctl stop <service>     # stop service
+sudo systemctl restart <service>  # restart service
+sudo systemctl status <service>   # check status
+sudo systemctl enable <service>   # start at boot
+
+---
+
+## 🔍 Search
+
+grep "text" file.txt        # search inside file
+find / -name file.txt       # find file in system
+
+---
+
+## 🧾 Redirection / Logs
+
+echo "text" > file.txt          # overwrite file
+echo "text" >> file.txt         # append to file
+command >> file.log 2>&1        # save output + errors
+
+---
+
+## 📦 Archive
+
+tar -cvf file.tar folder        # create archive
+tar -xvf file.tar               # extract archive
+tar -czvf file.tar.gz folder    # compress
+
+---
+
+## 🔑 SSH
+
+ssh user@ip              # connect to server
+scp file user@ip:/path   # copy file to server
+exit                     # disconnect
+
+---
+
+## ⏰ Cron Jobs
+
+crontab -e               # edit scheduled jobs
+crontab -l               # list scheduled jobs
+
+---
+
+## 📍 Key Logs
+
+/var/log/syslog          # system logs
+/var/log/auth.log        # authentication logs
+
+---
+
+# 🚀 CORE RULES
+
+* tail -f → debug logs in real time
+* systemctl → manage services
+* ssh → access servers
+* chmod → fix permission issues
+* df & du → check storage
+
