@@ -1,0 +1,3 @@
+This is a simple file which displays all linux must know commands for references, 
+
+Please review and practice it only gets better and not backwards from here go...
